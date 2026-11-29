@@ -30,5 +30,17 @@ Os dados vêm de uma base pública chamada Occupancy Detection Dataset (UCI / Ka
 A base usada no projeto pode ser baixada [neste link](https://drive.google.com/drive/folders/1smRISvWXPVRgpe3Hvj44j1KO5_ftJPT0?usp=sharing).
 
 
-## Fase 1 - Análise Exploratório (EDA)
+## Fase 1 - Análise Exploratória (EDA)
+
+Nesta etapa os dados foram analisados antes de qualquer modelo ser criado.
+
+- A base tem 20.560 registros, com uma medição por minuto durante cerca de duas semanas, e nenhum valor faltando.
+- A coluna de data e hora foi avaliada e depois removida, porque os modelos usam apenas as medições dos sensores.
+- Foram criados três gráficos: a distribuição de cada sensor com a sala vazia e ocupada, a proporção entre os dois casos e a relação entre os sensores.
+
+O que os dados mostraram:
+
+- A sala está vazia em 77% dos registros. Um modelo só será útil se acertar mais do que isso.
+- A luminosidade é o sinal mais forte de ocupação. CO₂ e temperatura ajudam, e a umidade quase não ajuda.
+- Os sensores trabalham em escalas muito diferentes (a luz vai de 0 a 1697, a temperatura de 19 a 24), o que precisará ser ajustado para um dos modelos.
 
