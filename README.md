@@ -1,0 +1,32 @@
+# PoupaEnergia — A sala está ocupada ou vazia?
+
+> Projeto Avaliativo do curso SCTEC Aperfeiçoar: Integração de IA com Dados [T1] — Módulo Único
+
+---
+
+## Qual problema o PoupaEnergia resolve?
+
+Imagine um prédio industrial com várias salas técnicas e escritórios. Muitas vezes o ar-condicionado
+e as luzes ficam ligados em salas onde não há ninguém, e isso gera desperdício de energia e dinheiro.
+
+O PoupaEnergia usa as informações de sensores instalados nas salas para descobrir automaticamente
+se o ambiente está ocupado ou vazio. Com essa resposta, o sistema do prédio pode desligar o
+ar-condicionado e a iluminação quando ninguém estiver usando a sala.
+
+---
+
+## Quais informações os sensores fornecem?
+
+| Informação | O que significa |
+|---|---|
+| Temperatura | Quão quente está a sala (°C) |
+| Umidade | Quanto vapor de água existe no ar (%) |
+| Luminosidade | Quanta luz há no ambiente (Lux) |
+| CO₂ | Quantidade de gás carbônico no ar; aumenta quando há pessoas respirando |
+| Razão de umidade | Um cálculo que combina umidade e temperatura |
+| Ocupação | A resposta que queremos prever: 0 = vazia, 1 = ocupada |  
+
+Os dados vêm de uma base pública chamada Occupancy Detection Dataset (UCI / Kaggle).
+A base usada no projeto pode ser baixada [neste link](https://drive.google.com/drive/folders/1smRISvWXPVRgpe3Hvj44j1KO5_ftJPT0?usp=sharing).
+
+
