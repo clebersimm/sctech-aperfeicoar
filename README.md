@@ -44,3 +44,5 @@ O que os dados mostraram:
 - A luminosidade é o sinal mais forte de ocupação. CO₂ e temperatura ajudam, e a umidade quase não ajuda.
 - Os sensores trabalham em escalas muito diferentes (a luz vai de 0 a 1697, a temperatura de 19 a 24), o que precisará ser ajustado para um dos modelos.
 
+## Fase 2: Limpeza e Tratamento de Dados (Data Prep)
+
