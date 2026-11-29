@@ -30,3 +30,5 @@ Os dados vêm de uma base pública chamada Occupancy Detection Dataset (UCI / Ka
 A base usada no projeto pode ser baixada [neste link](https://drive.google.com/drive/folders/1smRISvWXPVRgpe3Hvj44j1KO5_ftJPT0?usp=sharing).
 
 
+## Fase 1 - Análise Exploratório (EDA)
+
