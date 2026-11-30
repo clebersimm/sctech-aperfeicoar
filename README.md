@@ -63,3 +63,10 @@ Nesta etapa foi criada uma nova informação a partir das que já existiam.
 
 ## Fase 4: Divisão e Balanceamento dos Dados   
 
+Nesta etapa os dados foram separados em duas partes: uma para o modelo aprender e outra para testar se ele aprendeu de verdade.
+
+- As informações dos sensores (incluindo a nova coluna criada na Fase 3) foram separadas da resposta que queremos prever, que é se a sala está ocupada ou vazia.
+- 80% dos registros (15.295) ficaram para o modelo aprender e 20% (3.824) foram guardados para o teste final.
+- As duas partes mantêm a mesma proporção da base completa: 75% de sala vazia e 25% de sala ocupada. Assim o teste representa bem a situação real do prédio.
+- O sorteio da divisão é sempre o mesmo, para que qualquer pessoa que rode o projeto chegue aos mesmos resultados.
+- A divisão foi feita antes de qualquer ajuste nos dados. Se o ajuste usasse também os dados de teste, o modelo "veria" parte das respostas antes da prova e pareceria melhor do que realmente é.
