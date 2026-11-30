@@ -79,3 +79,12 @@ Nesta etapa os dados foram preparados de forma diferente para cada um dos dois m
 - O primeiro modelo (KNN) decide comparando a sala com situações parecidas do passado e mede essa semelhança pela distância entre os números dos sensores. Como a luz vai de 0 a 1.697 e a temperatura só de 19 a 24, a luz pesaria muito mais que os outros sensores. Por isso todos os sensores foram colocados na mesma escala.
 - O ajuste de escala foi calculado apenas com os dados de aprendizado e depois aplicado aos dados de teste, do mesmo jeito que acontecerá com as medições novas dos sensores no prédio.
 - O segundo modelo, Árvore de Decisão, usa os dados originais. Ele faz perguntas sobre um sensor de cada vez, como "a luz está acima de certo valor?", então a diferença de escala entre os sensores não atrapalha. Manter os valores originais também deixa as regras do modelo fáceis de entender.
+
+## Fase 6: Ajuste de Parâmetros e Combate ao Overfitting
+
+Nesta etapa os dois modelos foram treinados várias vezes, cada vez com um ajuste diferente, para encontrar o ponto em que eles aprendem o padrão sem decorar os dados.
+
+- Um modelo que decora acerta tudo nos dados que já viu, mas não melhora com os dados novos. Por isso cada ajuste foi medido nas duas partes: a de aprendizado e a de teste.
+- No primeiro modelo (KNN) foi testado quantas situações parecidas do passado ele consulta antes de decidir: 1, 3, 5, 7 e 9. Consultando só 1, ele acertou 100% no aprendizado e menos no teste, sinal de que decorou. Consultando 5, os acertos ficaram praticamente iguais nas duas partes (cerca de 99,5%), o resultado mais equilibrado.
+- No segundo modelo (Árvore de Decisão) foi testado quantas perguntas em sequência ele pode fazer: 3, 5, 7, 10 ou sem limite. Sem limite, ele chegou a 18 perguntas e acertou 100% no aprendizado, mas no teste ficou igual ao modelo com 10 perguntas. Com 3 perguntas, os resultados das duas partes ficaram quase iguais, mas com um pouco menos de acerto no teste.
+- Todos os ajustes acertaram mais de 98% no teste, bem acima dos 75% que alguém acertaria dizendo sempre que a sala está vazia. A escolha do melhor ajuste de cada modelo e a comparação entre os dois ficam para a Fase 7.
