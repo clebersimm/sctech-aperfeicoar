@@ -70,3 +70,12 @@ Nesta etapa os dados foram separados em duas partes: uma para o modelo aprender 
 - As duas partes mantêm a mesma proporção da base completa: 75% de sala vazia e 25% de sala ocupada. Assim o teste representa bem a situação real do prédio.
 - O sorteio da divisão é sempre o mesmo, para que qualquer pessoa que rode o projeto chegue aos mesmos resultados.
 - A divisão foi feita antes de qualquer ajuste nos dados. Se o ajuste usasse também os dados de teste, o modelo "veria" parte das respostas antes da prova e pareceria melhor do que realmente é.
+
+
+## Fase 5: Escalonamento de Variáveis (StandardScaler)
+
+Nesta etapa os dados foram preparados de forma diferente para cada um dos dois modelos que serão testados.
+
+- O primeiro modelo (KNN) decide comparando a sala com situações parecidas do passado e mede essa semelhança pela distância entre os números dos sensores. Como a luz vai de 0 a 1.697 e a temperatura só de 19 a 24, a luz pesaria muito mais que os outros sensores. Por isso todos os sensores foram colocados na mesma escala.
+- O ajuste de escala foi calculado apenas com os dados de aprendizado e depois aplicado aos dados de teste, do mesmo jeito que acontecerá com as medições novas dos sensores no prédio.
+- O segundo modelo, Árvore de Decisão, usa os dados originais. Ele faz perguntas sobre um sensor de cada vez, como "a luz está acima de certo valor?", então a diferença de escala entre os sensores não atrapalha. Manter os valores originais também deixa as regras do modelo fáceis de entender.
