@@ -88,3 +88,15 @@ Nesta etapa os dois modelos foram treinados várias vezes, cada vez com um ajust
 - No primeiro modelo (KNN) foi testado quantas situações parecidas do passado ele consulta antes de decidir: 1, 3, 5, 7 e 9. Consultando só 1, ele acertou 100% no aprendizado e menos no teste, sinal de que decorou. Consultando 5, os acertos ficaram praticamente iguais nas duas partes (cerca de 99,5%), o resultado mais equilibrado.
 - No segundo modelo (Árvore de Decisão) foi testado quantas perguntas em sequência ele pode fazer: 3, 5, 7, 10 ou sem limite. Sem limite, ele chegou a 18 perguntas e acertou 100% no aprendizado, mas no teste ficou igual ao modelo com 10 perguntas. Com 3 perguntas, os resultados das duas partes ficaram quase iguais, mas com um pouco menos de acerto no teste.
 - Todos os ajustes acertaram mais de 98% no teste, bem acima dos 75% que alguém acertaria dizendo sempre que a sala está vazia. A escolha do melhor ajuste de cada modelo e a comparação entre os dois ficam para a Fase 7.
+
+
+## Fase 7: Avaliação da Acurácia e Veredito Final
+
+Nesta etapa o melhor ajuste de cada modelo foi colocado à prova com os dados de teste, que nenhum dos dois tinha visto, para decidir qual deles o prédio deve usar.
+
+- Do primeiro modelo (KNN) foi escolhido o ajuste que consulta 5 situações parecidas do passado, o mais equilibrado da Fase 6. Da Árvore de Decisão foi escolhido o limite de 7 perguntas em sequência, que acerta mais que as árvores menores sem decorar os dados.
+- Nos 3.824 registros de teste, o KNN acertou 99,48% e errou 20 vezes. A Árvore de Decisão acertou 99,01% e errou 38 vezes, quase o dobro.
+- O erro mais grave para o prédio é dizer que a sala está vazia quando tem gente dentro, porque o sistema desligaria a luz e o ar-condicionado com pessoas na sala. O KNN errou assim 7 vezes, e a árvore 13.
+- O outro erro, dizer que a sala está ocupada quando está vazia, só deixa os equipamentos ligados sem necessidade. O KNN errou assim 13 vezes, e a árvore 25.
+
+O modelo escolhido para o PoupaEnergia é o KNN. Ele acertou mais, errou menos nos dois tipos de erro e teve o mesmo desempenho nos dados de aprendizado e nos dados novos. A Árvore de Decisão continua sendo uma boa opção quando for preciso explicar com facilidade por que o sistema tomou cada decisão.
