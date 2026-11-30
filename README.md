@@ -100,3 +100,8 @@ Nesta etapa o melhor ajuste de cada modelo foi colocado à prova com os dados de
 - O outro erro, dizer que a sala está ocupada quando está vazia, só deixa os equipamentos ligados sem necessidade. O KNN errou assim 13 vezes, e a árvore 25.
 
 O modelo escolhido para o PoupaEnergia é o KNN. Ele acertou mais, errou menos nos dois tipos de erro e teve o mesmo desempenho nos dados de aprendizado e nos dados novos. A Árvore de Decisão continua sendo uma boa opção quando for preciso explicar com facilidade por que o sistema tomou cada decisão.
+
+## Arquivos 
+
+Resolução - [Notebook poupaenergia](notebooks/poupaenergia.ipynb)   
+Fonte de dados utilizada - [Data](data/)
