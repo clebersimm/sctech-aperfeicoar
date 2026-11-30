@@ -59,3 +59,7 @@ Nesta etapa foi criada uma nova informação a partir das que já existiam.
 
 - A nova coluna divide o CO₂ pela luminosidade. Ela junta dois sinais de presença em um só número: com a sala vazia o valor fica alto (perto de 477), e com a sala ocupada cai para perto de 2.
 - Foi somado 1 à luminosidade antes da divisão para evitar divisão por zero, já que a luz fica apagada na maior parte do tempo com a sala vazia.
+
+
+## Fase 4: Divisão e Balanceamento dos Dados   
+
